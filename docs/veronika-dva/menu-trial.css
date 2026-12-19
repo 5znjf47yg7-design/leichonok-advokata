@@ -26,13 +26,16 @@
 .mast .legacy-mark .review-mobile-tag{display:none}
 @media(max-width:720px){.mast .legacy-mark .review-desktop-tag{display:none}.mast .legacy-mark .review-mobile-tag{display:inline}}
 
-/* Keep the separator attached to the visible width of the name on phones. */
+/* Draw the divider in the menu itself so its background cannot cover the rule. */
+.review-menu-divider{display:none}
 @media(max-width:720px){
-.mast .legacy-mark .review-mast-name{
-  position:relative;display:block;width:max-content;max-width:100%;margin-inline:auto;
-}
-.mast .legacy-mark .review-mast-name::after{
-  content:"";position:absolute;inset-inline-start:0;inset-block-start:calc(100% + 46.2px);
-  width:86%;height:1px;background:#3b3c3a;pointer-events:none;
+.mast .legacy-mark .review-mast-name{display:block;width:max-content;max-width:100%;margin-inline:auto}
+.mast .compact-nav .review-menu-divider{
+  display:block;
+  inline-size:max-content;max-inline-size:calc(100% - 32px);block-size:1px;
+  margin:-8px auto 7px;
+  background:#3b3c3a;color:transparent;overflow:hidden;
+  font:500 clamp(18px,5.25vw,23px)/1.16 Georgia,serif;
+  white-space:nowrap;pointer-events:none;
 }
 }
