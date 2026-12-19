@@ -43,7 +43,7 @@
 .home-bio h2{margin-bottom:15px}.bio-lead{font-size:19px;max-width:400px}.home-bio .reading p:first-child{margin-top:0}.bio-link{font-weight:700;text-decoration-color:#9c7240;text-underline-offset:4px}
 .trust-row .trust-role{font-size:clamp(19px,2.1vw,28px);line-height:1.13}
 .online-band{background:#22201e;color:#fbf8f0;border-color:#39332c;padding:38px 0}
-.online-band .eyebrow{color:#eac18a}.online-band p{color:#ded8ce}.online-band .button{background:#efac5d;color:#181411;flex-shrink:0}.online-band .button:hover{background:#ffc47d}
+.online-band .eyebrow{color:var(--gold)}.online-band p{color:#ded8ce}.online-band .button{flex-shrink:0}
 .image-hero img{object-position:center 25%}
 @media(max-width:720px){.practice-row{grid-template-columns:repeat(2,minmax(0,1fr))}.practice-tab{border-bottom:1px solid #dcdad4}.practice-tab:nth-child(even){border-right:1px solid #dcdad4}.practice-tab:nth-child(even) .practice-panel{left:auto;right:0}.practice-tab summary{font-size:14px;min-height:48px;line-height:1.25}.home-bio{grid-template-columns:1fr;gap:12px}.image-hero img{object-position:center 25%}}
 .practice-tab summary:hover{color:#171717}
@@ -344,3 +344,23 @@
 }
 
 .price-layout{row-gap:1rem}
+
+/* Pricing: unboxed amounts and a button aligned to the portrait's lower edge. */
+.price-list .fee-amount{padding:0;background:none;color:inherit;border-radius:0}
+.price-list .consultation-price-rates dt{max-width:17rem;line-height:1.35}
+@media(min-width:881px){
+  .price-content{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
+  .price-content .price-list{width:100%}
+  .price-content .price-cta{margin-top:auto}
+}
+
+@media(min-width:591px){
+  .method .steps{row-gap:0}
+  .method .steps>div{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-items:start}
+  .method .steps>div>p:last-child{grid-row:3}
+  .method .steps>div:last-child{display:block}
+  .method .steps .method-step-copy{grid-row:2 / span 2}
+}
+@media(max-width:590px){
+  .method .steps>div+div>p+p{margin-top:calc(10px + 1lh)}
+}
