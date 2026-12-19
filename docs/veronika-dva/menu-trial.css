@@ -25,3 +25,13 @@
 
 .mast .legacy-mark .review-mobile-tag{display:none}
 @media(max-width:720px){.mast .legacy-mark .review-desktop-tag{display:none}.mast .legacy-mark .review-mobile-tag{display:inline}}
+
+/* Match the bottom masthead rule with an inset separator above the mobile menu. */
+@media(max-width:720px){
+.mast .compact-nav{
+  background-image:linear-gradient(#3b3c3a,#3b3c3a);
+  background-repeat:no-repeat;
+  background-size:calc(100% - 32px) 1px;
+  background-position:center 6px;
+}
+}
