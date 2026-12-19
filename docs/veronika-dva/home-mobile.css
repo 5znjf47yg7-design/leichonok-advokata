@@ -1,0 +1,27 @@
+/* Mobile home preview only; not included in the live build. */
+@media(max-width:720px){
+  .hero{background:radial-gradient(ellipse at 87% 68%,#303131 0%,#202223 53%,#1b1d1e 100%)}
+  .hero .hero-grid{
+    position:relative; isolation:isolate;
+    grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);
+    grid-template-rows:auto minmax(clamp(171px,46vw,300px),auto);
+  }
+  .hero .hero-copy .hero-title{
+    padding-top:clamp(25px,7vw,43px);position:relative;z-index:2;
+    font-size:clamp(22px,6.85vw,40px);margin-bottom:5px;
+  }
+  .hero .hero-description{padding:9px 5px 16px 0}
+  .hero .hero-description>p:not(.coverage){font-size:clamp(11px,3vw,13px);line-height:1.43;max-width:22ch}
+  .hero .hero-description>.coverage{font-size:clamp(11px,2.95vw,14px);line-height:1.3}
+  .hero .image-hero{grid-row:1/3;min-height:0;width:calc(100% + clamp(20px,7.3vw,50px));justify-self:end;z-index:0}
+  .hero .image-hero img{
+    object-position:center 6%;
+    mask-image:linear-gradient(to right,transparent 1%,rgba(0,0,0,.4) 15%,#000 42%),linear-gradient(to bottom,transparent 0,#000 clamp(48px,15vw,88px));
+    mask-composite:intersect;
+  }
+  .trust.trust-cards{padding-block:8px}
+  .trust.trust-cards .trust-four{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;width:calc(100% - 24px)}
+  .trust.trust-cards .trust-four>div{min-height:44px;padding:5px 6px;border-radius:6px}
+  .trust.trust-cards .trust-four strong,.trust.trust-cards .trust-four .trust-role{font-size:clamp(10.5px,3.05vw,14px);line-height:1.14}
+  .trust.trust-cards .trust-value{font-size:1.13em}
+}
