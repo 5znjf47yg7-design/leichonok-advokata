@@ -22,3 +22,6 @@
 .mast .legacy-mark small{block-size:31.2px;align-content:center;font-size:min(8.48px,1.96vw);line-height:15.6px}
 .mast .legacy-mark small .review-mobile-tag{font-size:inherit!important;white-space:nowrap}
 }
+
+.mast .legacy-mark .review-mobile-tag{display:none}
+@media(max-width:720px){.mast .legacy-mark .review-desktop-tag{display:none}.mast .legacy-mark .review-mobile-tag{display:inline}}
