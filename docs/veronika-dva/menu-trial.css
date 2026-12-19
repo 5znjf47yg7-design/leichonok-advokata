@@ -2,6 +2,7 @@
 .mast .compact-nav{background:inherit;padding-top:14px}
 .mast .compact-nav .full-nav-row{gap:clamp(16px,4.6vw,24px);justify-content:flex-start;padding:1px 3px 2px}
 .mast .compact-nav .full-nav-row>.main-direct,.mast .compact-nav .full-nav-row>.main-drop>summary{justify-content:center;text-align:center;min-height:48px;padding:4px 2px;font-size:clamp(14px,3.8vw,17px);font-weight:770;line-height:1.10;white-space:nowrap;gap:0}
+.mast .compact-nav .full-nav-row>.main-drop:first-of-type>summary{font-weight:620}
 .mast .compact-nav .full-nav-row>.main-drop>summary::after{display:none}
 .mast .compact-nav .trial-desktop-label{display:none}
 .mast .compact-nav .trial-mobile-label{display:block;width:max-content}
