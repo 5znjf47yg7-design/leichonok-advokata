@@ -11,3 +11,14 @@
 .mast .compact-nav .main-panel{max-height:min(65vh,480px);overflow:auto}
 }
 @media(min-width:721px){.mast .compact-nav .trial-mobile-label{display:none}}
+
+/* Match the homepage masthead and reserve the same subtitle space throughout the mobile review site. */
+@media(max-width:720px){
+.mast .legacy-bar.mast-top{display:flex;justify-content:center;min-height:0;gap:0;padding:7px 0 6px;text-align:center}
+.mast .mast-top .mast-cta[aria-hidden="true"]{display:none}
+.mast .legacy-mark{display:block;width:100%;text-align:center;font-size:clamp(18px,5.25vw,23px)}
+.mast .legacy-mark small{margin-top:3px}
+.mast .review-tag-first{white-space:normal!important}
+.mast .legacy-mark small{block-size:31.2px;align-content:center;font-size:min(8.48px,1.96vw);line-height:15.6px}
+.mast .legacy-mark small .review-mobile-tag{font-size:inherit!important;white-space:nowrap}
+}
