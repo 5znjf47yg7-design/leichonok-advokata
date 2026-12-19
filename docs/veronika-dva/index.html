@@ -113,7 +113,11 @@
 </style>
 <style>
 @media(max-width:720px){
-.mobile-home-actions .primary-switch.is-online-selected .switch-highlight{transform:translateX(calc(100% + var(--switch-gap)))}
+.mobile-home-actions .primary-switch{--switch-gap:6px;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr}
+.mobile-home-actions .primary-switch .switch-choice{font-size:clamp(16px,4.7vw,21px);line-height:1.16;min-height:54px;padding:10px 12px}
+.mobile-home-actions .primary-switch .switch-highlight{inset:3px 3px auto;width:auto;height:calc((100% - 6px - var(--switch-gap))/2)}
+.mobile-home-actions .primary-switch.is-online-selected .switch-highlight,.mobile-home-actions .primary-switch:has(.online-choice:focus-visible) .switch-highlight{transform:translateY(calc(100% + var(--switch-gap)))}
+@media(hover:hover){.mobile-home-actions .primary-switch:has(.online-choice:hover) .switch-highlight{transform:translateY(calc(100% + var(--switch-gap)))}}
 .mobile-home-actions .primary-switch.is-online-selected .consult-choice{color:#f8f6f1}
 .mobile-home-actions .primary-switch.is-online-selected .online-choice{color:#171717}
 }
