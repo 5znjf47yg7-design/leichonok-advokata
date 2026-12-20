@@ -367,7 +367,7 @@
 
 /* Home links in the neutral bands surrounding page content. */
 .return-home-strip{background:#eeedeb;padding-block:6px;color:#252525}
-.return-home-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:4px 11px;border:1px solid #c9c7c2;border-radius:7px;background:#f8f7f5;color:#252525;font:600 14px/1.2 system-ui,sans-serif;text-decoration:none}
+.return-home-link{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:3px 11px;border:0;border-radius:999px;background:#ececea;color:#252525;font:500 12px/1.2 system-ui,sans-serif;text-decoration:none}
 .return-home-link:hover{background:#e5e3de;text-decoration:underline}
 .return-home-link:focus-visible{outline:2px solid #76511d;outline-offset:2px}
-.return-home-link span{font-size:17px}
+.return-home-link span{font-size:14px}
