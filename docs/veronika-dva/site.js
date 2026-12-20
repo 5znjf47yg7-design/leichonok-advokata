@@ -47,3 +47,26 @@ document.querySelectorAll('.full-nav').forEach(nav => {
   document.addEventListener('click', event => { if (!nav.contains(event.target)) dismiss(false); });
   nav.addEventListener('keydown', event => { if (event.key === 'Escape') dismiss(true); });
 });
+
+(() => {
+  const main = document.querySelector('main#main');
+  if (!main || !document.querySelector('header .full-nav') || !document.querySelector('footer')) return;
+  const makeHomeLink = (position) => {
+    const row = document.createElement('div');
+    row.className = 'return-home-strip return-home-strip--' + position;
+    const wrap = document.createElement('div');
+    wrap.className = 'wrap';
+    const link = document.createElement('a');
+    link.className = 'return-home-link';
+    link.setAttribute('href','/leichonok-advokata/veronika-dva/');
+    const arrow = document.createElement('span');
+    arrow.setAttribute('aria-hidden','true');
+    arrow.textContent = '←';
+    link.append(arrow, 'На главную');
+    wrap.append(link);
+    row.append(wrap);
+    return row;
+  };
+  main.prepend(makeHomeLink('top'));
+  main.append(makeHomeLink('bottom'));
+})();
